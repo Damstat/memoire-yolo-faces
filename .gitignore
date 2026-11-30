@@ -1,0 +1,15 @@
+# Données et résultats lourds
+data/raw/*
+data/yolo/*
+!data/**/.gitkeep
+results/runs/*
+results/predictions/*
+!results/**/.gitkeep
+*.pt
+*.zip
+
+# YOLOv5 cloné
+third_party/
+
+# Notebooks
+.ipynb_checkpoints/
