@@ -8,6 +8,7 @@ authors = [
 ]
 requires-python = ">=3.13"
 dependencies = [
+    "huggingface-hub>=2.5.0",
     "matplotlib>=3.11.2",
     "opencv-python>=5.1.0.95",
     "pandas>=3.1.1",
